@@ -12,7 +12,8 @@ Alle Versionen: [Releases](https://github.com/Arachnolord/fah-cockpit/releases) 
 
 ## So sieht es aus
 
-**Übersicht** – alle Projekte mit Stand, Version, letzter Änderung, Git-Zustand und offener Arbeit:
+**Übersicht** – oben deine Favoriten (Stern ☆ an jeder Zeile, auch in der Seitenleiste), darunter alle übrigen Projekte
+mit Stand, Version, letzter Änderung, Git-Zustand und offener Arbeit:
 
 <img src="../docs/screenshots/uebersicht.png" alt="Übersicht aller Projekte" width="760">
 
@@ -38,7 +39,7 @@ arbeitet sie der Reihe nach in einem Gespräch ab und pusht am Ende einmal gesam
 
 <img src="../docs/screenshots/freigabe.png" alt="Freigabe-Karte für einen git push" width="760">
 
-| Aufträge – mehrere gleichzeitig, der Rest in der Schlange (vorziehen oder abbrechen) | Offene To-dos über alle Projekte |
+| Aufträge – mehrere gleichzeitig, der Rest in der Schlange (vorziehen oder abbrechen) | Offene To-dos – Favoriten zuerst, Filter, Prüfstand und „Prüfen“ je Projekt |
 |---|---|
 | <img src="../docs/screenshots/auftraege.png" alt="Aufträge" width="380"> | <img src="../docs/screenshots/todos.png" alt="Offene To-dos" width="380"> |
 | **Notizen** | **Wissensnetz** |
@@ -69,6 +70,11 @@ Tokyo Night …) oder „Wie macOS“; die Titelleiste färbt sich mit:
   mit den Abschnitten `## Stand`, `## Offen` (`- [ ] …`) und `## Erledigt`. Claude pflegt sie nach jedem Auftrag, du
   kannst sie im Cockpit selbst bearbeiten. Ein Kennzeichen vorn am To-do sortiert es: `(Betreiber)` für deine eigenen
   Schritte, `(Praxistest)` für Prüfungen am echten Gerät, `(optional)`.
+- **Favoriten:** Der Stern ☆ an einem Projekt heftet es oben in der Übersicht, in den To-dos und in der Seitenleiste an.
+- **Stimmen die To-dos?** „Prüfen“ an einem Projekt (oder „… Projekte prüfen lassen“ für alle ungeprüften) startet einen
+  Auftrag: Claude gleicht jedes offene To-do mit seinem Gedächtnis, der Projekt-Doku, dem Code und Git ab, hakt Erledigtes
+  mit Beleg ab, macht Halbfertiges zu deinem Schritt und streicht Überholtes. Danach zeigt das Projekt „✓ geprüft“ – bis
+  neue Commits kommen („seitdem geändert“).
 - **Aufträge:** „Erledigen“ an einem To-do, „Mehrere wählen“ für mehrere To-dos in einem Auftrag oder eine eigene
   Anweisung auf der Projektseite. Ein wartender Auftrag lässt sich mit „Abbrechen“ aus der Schlange nehmen: Seine To-dos
   bleiben offen, eine eigene Anweisung kommt als To-do in die Stand-Datei. Bilder kommen mit ⌘V,
