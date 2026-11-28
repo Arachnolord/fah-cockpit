@@ -39,7 +39,7 @@ arbeitet sie der Reihe nach in einem Gespräch ab und pusht am Ende einmal gesam
 
 <img src="../docs/screenshots/freigabe.png" alt="Freigabe-Karte für einen git push" width="760">
 
-| Aufträge – mehrere gleichzeitig, der Rest in der Schlange (vorziehen oder abbrechen) | Offene To-dos – Favoriten zuerst, Filter, Prüfstand und „Prüfen“ je Projekt |
+| Aufträge – mehrere gleichzeitig, der Rest in der Schlange (vorziehen oder abbrechen), „Alle pausieren“ | Offene To-dos – Favoriten zuerst, Filter, Prüfstand und „Prüfen“ je Projekt |
 |---|---|
 | <img src="../docs/screenshots/auftraege.png" alt="Aufträge" width="380"> | <img src="../docs/screenshots/todos.png" alt="Offene To-dos" width="380"> |
 | **Notizen** | **Wissensnetz** |
@@ -50,7 +50,8 @@ Tokyo Night …) oder „Wie macOS“; die Titelleiste färbt sich mit:
 
 <img src="../docs/screenshots/themen.png" alt="Dieselben Seiten in Basic, Solarized Dunkel, Dracula und Homebrew" width="760">
 
-**Einstellungen** – Aussehen, Modell, Aufwand, wie viele Aufträge parallel laufen, Anmeldung und Nutzungslimit:
+**Einstellungen** – Aussehen, „Woher kommt was“ (Projektordner, Vault, Claudes Wissen), Modell, Aufwand, wie viele Aufträge
+parallel laufen, „To-dos automatisch prüfen“, Anmeldung und Nutzungslimit:
 
 <img src="../docs/screenshots/einstellungen.png" alt="Einstellungen" width="760">
 
