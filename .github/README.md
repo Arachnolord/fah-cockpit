@@ -25,7 +25,12 @@ arbeitet sie der Reihe nach in einem Gespräch ab und pusht am Ende einmal gesam
 
 <img src="../docs/screenshots/todos-mehrere-waehlen.png" alt="Mehrere To-dos auswählen" width="760">
 
-**Auftrag** – Claude arbeitet im Hintergrund, jeder Schritt mit Dauer und Ausgabe:
+**Auftrag in Worten** – Claudes Sätze als Kapitel, die Schritte verständlich statt roher Befehle, rechts der Überblick
+(Fortschritt der To-dos, geänderte Dateien, Commits, Tests); „Pausieren“ hält vor dem nächsten Schritt an:
+
+<img src="../docs/screenshots/auftrag-mehrere-todos.png" alt="Auftrag mit Kapiteln, Schritten in Worten und Überblick" width="760">
+
+**Auftrag mit Bild** – Claude arbeitet im Hintergrund, du kannst jederzeit nachschreiben:
 
 <img src="../docs/screenshots/auftrag-mit-bild.png" alt="Laufender Auftrag mit Verlauf" width="760">
 
