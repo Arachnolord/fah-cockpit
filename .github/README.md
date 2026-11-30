@@ -50,10 +50,16 @@ Tokyo Night …) oder „Wie macOS“; die Titelleiste färbt sich mit:
 
 <img src="../docs/screenshots/themen.png" alt="Dieselben Seiten in Basic, Solarized Dunkel, Dracula und Homebrew" width="760">
 
-**Einstellungen** – Aussehen, „Woher kommt was“ (Projektordner, Vault, Claudes Wissen), Modell, Aufwand, wie viele Aufträge
-parallel laufen, „To-dos automatisch prüfen“, Anmeldung und Nutzungslimit:
+**Einstellungen** – Modell, Aufwand, wie viele Aufträge gleichzeitig laufen (empfohlen 3), „To-dos automatisch prüfen“,
+„Claude Code auf diesem Mac“ (Version, Aktualisieren, Installieren, Anmelden/Abmelden ohne Terminal), „Woher kommt was“,
+Nutzungslimit und Aussehen:
 
 <img src="../docs/screenshots/einstellungen.png" alt="Einstellungen" width="760">
+
+**Anmelden ohne Terminal** – wie `/login`: Die Anmeldeseite geht im Browser auf und meldet sich von selbst zurück; zeigt sie
+einen Code, kommt er ins Feld:
+
+<img src="../docs/screenshots/claude-anmelden.png" alt="Neu anmelden im Cockpit" width="760">
 
 ## Erster Start
 
