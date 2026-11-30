@@ -75,8 +75,9 @@ parallel laufen, „To-dos automatisch prüfen“, Anmeldung und Nutzungslimit:
 - **Stimmen die To-dos?** „Prüfen“ an einem Projekt (oder „… Projekte prüfen lassen“ für alle ungeprüften) startet einen
   Auftrag: Claude gleicht jedes offene To-do mit seinem Gedächtnis, der Projekt-Doku, dem Code und Git ab, hakt Erledigtes
   mit Beleg ab, macht Halbfertiges zu deinem Schritt und streicht Überholtes – ohne Rückfrage. Danach zeigt das Projekt
-  „✓ geprüft“ – bis neue Commits kommen („seitdem geändert“); solche Projekte prüft das Cockpit von selbst nach, eins nach
-  dem anderen, wenn nichts anderes ansteht (abschaltbar in den Einstellungen).
+  „✓ geprüft“ – bis neue Commits kommen („2 Commits seitdem“); solche Projekte prüft das Cockpit von selbst nach, eins nach
+  dem anderen, wenn nichts anderes ansteht und dort gerade niemand arbeitet – die Pille sagt, wann („prüft gegen 14:40“,
+  „in Arbeit – prüft frühestens 15:06“). Abschaltbar in den Einstellungen.
 - **Aufträge:** „Erledigen“ an einem To-do, „Mehrere wählen“ für mehrere To-dos in einem Auftrag oder eine eigene
   Anweisung auf der Projektseite. Ein wartender Auftrag lässt sich mit „Abbrechen“ aus der Schlange nehmen: Seine To-dos
   bleiben offen, eine eigene Anweisung kommt als To-do in die Stand-Datei. Bilder kommen mit ⌘V,
