@@ -22,7 +22,8 @@ mit Stand, Version, letzter Änderung, Git-Zustand und offener Arbeit:
 <img src="../docs/screenshots/projekt-bild-einfuegen.png" alt="Projektseite mit Auftrag und eingefügtem Bild" width="760">
 
 **Mehrere To-dos in einem Auftrag** – „Mehrere wählen“, To-dos antippen, dann „Als ein Auftrag erledigen“: Claude
-arbeitet sie der Reihe nach in einem Gespräch ab und pusht am Ende einmal gesammelt:
+arbeitet sie der Reihe nach in einem Gespräch ab und pusht am Ende einmal gesammelt. Auch deine eigenen Schritte sind
+wählbar, wenn ihre Anleitung einen Satz „Erledige …“ für Claude hat:
 
 <img src="../docs/screenshots/todos-mehrere-waehlen.png" alt="Mehrere To-dos auswählen" width="760">
 
@@ -104,7 +105,8 @@ einen Code, kommt er ins Feld:
 
 ## Gut zu wissen
 
-- Das Cockpit lauscht nur auf diesem Mac (127.0.0.1:8130); nach außen spricht nur Claude Code mit deinem Konto.
+- Das Cockpit lauscht nur auf diesem Mac (127.0.0.1:8130) und antwortet nur mit dem Schlüssel, den die App bei jedem
+  Start des Dienstes neu würfelt; nach außen spricht nur Claude Code mit deinem Konto.
 - Jeder Auftrag ist ein eigenes Claude im Hintergrund. Mehrere gleichzeitig sind schneller fertig, verbrauchen das
   Nutzungslimit aber auch schneller.
 - Protokoll: `~/Library/Logs/fah-cockpit.log`.
