@@ -36,6 +36,10 @@ wählbar, wenn ihre Anleitung einen Satz „Erledige …“ für Claude hat:
 
 <img src="../docs/screenshots/auftrag-mit-bild.png" alt="Laufender Auftrag mit Verlauf" width="760">
 
+**Bilder, GIFs und Clips im Schritt** – was Claude ansieht oder rendert, steht direkt im Verlauf, ohne Aufklappen:
+
+<img src="../docs/screenshots/auftrag-bild-im-schritt.png" alt="Bild direkt im Schritt des Auftrags" width="760">
+
 **Freigabe** – Schritte nach außen warten auf dein Ja:
 
 <img src="../docs/screenshots/freigabe.png" alt="Freigabe-Karte für einen git push" width="760">
