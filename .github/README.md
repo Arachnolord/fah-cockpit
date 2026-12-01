@@ -40,7 +40,7 @@ wählbar, wenn ihre Anleitung einen Satz „Erledige …“ für Claude hat:
 
 <img src="../docs/screenshots/freigabe.png" alt="Freigabe-Karte für einen git push" width="760">
 
-| Aufträge – mehrere gleichzeitig, der Rest in der Schlange (vorziehen oder abbrechen), „Alle pausieren“ | Offene To-dos – Favoriten zuerst, Filter, Prüfstand und „Prüfen“, unter deinen Schritten „So geht's“ mit Befehl zum Kopieren |
+| Aufträge – jedes Projekt mit eigener Farbe, mehrere gleichzeitig, der Rest in der Schlange (vorziehen oder abbrechen), „Alle pausieren“ | Offene To-dos – Favoriten zuerst, Filter, Prüfstand und „Prüfen“, unter deinen Schritten „So geht's“ mit Befehl zum Kopieren |
 |---|---|
 | <img src="../docs/screenshots/auftraege.png" alt="Aufträge" width="380"> | <img src="../docs/screenshots/todos.png" alt="Offene To-dos" width="380"> |
 | **Notizen** | **Wissensnetz** |
