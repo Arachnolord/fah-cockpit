@@ -28,7 +28,8 @@ wählbar, wenn ihre Anleitung einen Satz „Erledige …“ für Claude hat:
 <img src="../docs/screenshots/todos-mehrere-waehlen.png" alt="Mehrere To-dos auswählen" width="760">
 
 **Auftrag in Worten** – Claudes Sätze als Kapitel, die Schritte verständlich statt roher Befehle, rechts der Überblick
-(Fortschritt der To-dos, geänderte Dateien, Commits, Tests); „Pausieren“ hält vor dem nächsten Schritt an:
+(Fortschritt der To-dos, geänderte Dateien, Commits, Tests); „Pausieren“ hält vor dem nächsten Schritt an, **Esc**
+unterbricht sofort wie in Claude Code – danach einfach weiterschreiben, das Gespräch bleibt:
 
 <img src="../docs/screenshots/auftrag-mehrere-todos.png" alt="Auftrag mit Kapiteln, Schritten in Worten und Überblick" width="760">
 
