@@ -42,6 +42,10 @@ Grau heißt nicht ausgeführt oder nur nachgesehen, rot heißt ging schief, dazu
 
 <img src="../docs/screenshots/auftrag-mit-bild.png" alt="Laufender Auftrag mit Verlauf" width="760">
 
+**Nachricht ändern oder löschen** – solange Claude deine Nachricht noch nicht gelesen hat, lässt sie sich ändern oder zurückziehen:
+
+<img src="../docs/screenshots/nachricht-aendern.png" alt="Abgeschickte Nachricht ändern, bevor Claude sie liest" width="760">
+
 **Bilder, GIFs und Clips im Schritt** – was Claude ansieht oder rendert, steht direkt im Verlauf, ohne Aufklappen:
 
 <img src="../docs/screenshots/auftrag-bild-im-schritt.png" alt="Bild direkt im Schritt des Auftrags" width="760">
