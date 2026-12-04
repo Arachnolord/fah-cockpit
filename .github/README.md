@@ -99,7 +99,8 @@ einen Code, kommt er ins Feld:
   Anweisung auf der Projektseite. Ein wartender Auftrag lässt sich mit „Abbrechen“ aus der Schlange nehmen: Seine To-dos
   bleiben offen, eine eigene Anweisung kommt als To-do in die Stand-Datei. Bilder kommen mit ⌘V,
   durch Hineinziehen (auch aus der Vorschau oder aus Fotos) oder über „Bild …“ dazu. Während Claude arbeitet, kannst du
-  nachschreiben. Bis zu acht Aufträge laufen gleichzeitig (Standard zwei), im selben Projekt immer einer nach dem anderen.
+  nachschreiben. Bis zu acht Aufträge laufen gleichzeitig (Standard zwei). Ein neues To-do für ein Projekt, in dem schon
+  ein Auftrag läuft oder wartet, kommt zu diesem dazu – ein Projekt, ein Lauf, nichts doppelt.
 - **Menüleiste:** Das Symbol zeigt, wenn ein Auftrag auf dich wartet, und das Nutzungslimit; dazu gibt es echte
   Mitteilungen.
 - **Notizen und Wissensnetz:** Ideen und Notizen im Vault lesen und bearbeiten; das Wissensnetz zeigt Projekte, Notizen
