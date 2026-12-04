@@ -33,6 +33,11 @@ unterbricht sofort wie in Claude Code – danach einfach weiterschreiben, das Ge
 
 <img src="../docs/screenshots/auftrag-mehrere-todos.png" alt="Auftrag mit Kapiteln, Schritten in Worten und Überblick" width="760">
 
+**Fehler in Worten**: Jeder Schritt, der nicht geklappt hat, sagt, was passiert ist und ob dabei etwas verändert wurde.
+Grau heißt nicht ausgeführt oder nur nachgesehen, rot heißt ging schief, dazu „✓ danach Tests grün“, wenn es später geklappt hat:
+
+<img src="../docs/screenshots/fehler-in-worten.png" alt="Schritte mit Kurzinfo zum Fehler: behoben und harmlos" width="760">
+
 **Auftrag mit Bild** – Claude arbeitet im Hintergrund, du kannst jederzeit nachschreiben:
 
 <img src="../docs/screenshots/auftrag-mit-bild.png" alt="Laufender Auftrag mit Verlauf" width="760">
