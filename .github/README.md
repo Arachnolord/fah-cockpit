@@ -61,7 +61,7 @@ Tokyo Night …) oder „Wie macOS“; die Titelleiste färbt sich mit:
 
 <img src="../docs/screenshots/themen.png" alt="Dieselben Seiten in Basic, Solarized Dunkel, Dracula und Homebrew" width="760">
 
-**Einstellungen** – Modell, Aufwand, wie viele Aufträge gleichzeitig laufen (empfohlen 3), „To-dos automatisch prüfen“,
+**Einstellungen** – Modell, Aufwand, wie viele Aufträge gleichzeitig laufen (empfohlen 2), „To-dos automatisch prüfen“,
 „Claude Code auf diesem Mac“ (Version, Aktualisieren, Installieren, Anmelden/Abmelden ohne Terminal), „Woher kommt was“,
 Nutzungslimit und Aussehen:
 
@@ -99,7 +99,7 @@ einen Code, kommt er ins Feld:
   Anweisung auf der Projektseite. Ein wartender Auftrag lässt sich mit „Abbrechen“ aus der Schlange nehmen: Seine To-dos
   bleiben offen, eine eigene Anweisung kommt als To-do in die Stand-Datei. Bilder kommen mit ⌘V,
   durch Hineinziehen (auch aus der Vorschau oder aus Fotos) oder über „Bild …“ dazu. Während Claude arbeitet, kannst du
-  nachschreiben. Bis zu fünf Aufträge laufen gleichzeitig (Standard drei), im selben Projekt immer einer nach dem anderen.
+  nachschreiben. Bis zu acht Aufträge laufen gleichzeitig (Standard zwei), im selben Projekt immer einer nach dem anderen.
 - **Menüleiste:** Das Symbol zeigt, wenn ein Auftrag auf dich wartet, und das Nutzungslimit; dazu gibt es echte
   Mitteilungen.
 - **Notizen und Wissensnetz:** Ideen und Notizen im Vault lesen und bearbeiten; das Wissensnetz zeigt Projekte, Notizen
@@ -118,7 +118,8 @@ einen Code, kommt er ins Feld:
 - Das Cockpit lauscht nur auf diesem Mac (127.0.0.1:8130) und antwortet nur mit dem Schlüssel, den die App bei jedem
   Start des Dienstes neu würfelt; nach außen spricht nur Claude Code mit deinem Konto.
 - Jeder Auftrag ist ein eigenes Claude im Hintergrund. Mehrere gleichzeitig sind schneller fertig, verbrauchen das
-  Nutzungslimit aber auch schneller.
+  Nutzungslimit aber auch schneller. Eine Speicherbremse startet einen weiteren Auftrag nur, wenn der Mac genug freien
+  Speicher hat, nicht gerade aus dem Swap zurückholt und nicht ausgelastet ist.
 - Protokoll: `~/Library/Logs/fah-cockpit.log`.
 
 ## Fremdbestandteile
