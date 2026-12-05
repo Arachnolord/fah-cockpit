@@ -101,8 +101,9 @@ einen Code, kommt er ins Feld:
   „in Arbeit – prüft frühestens 15:06“). Abschaltbar in den Einstellungen.
 - **Aufträge:** „Erledigen“ an einem To-do, „Mehrere wählen“ für mehrere To-dos in einem Auftrag oder eine eigene
   Anweisung auf der Projektseite. Ein wartender Auftrag lässt sich mit „Abbrechen“ aus der Schlange nehmen: Seine To-dos
-  bleiben offen, eine eigene Anweisung kommt als To-do in die Stand-Datei. Bilder kommen mit ⌘V,
-  durch Hineinziehen (auch aus der Vorschau oder aus Fotos) oder über „Bild …“ dazu. Während Claude arbeitet, kannst du
+  bleiben offen, eine eigene Anweisung kommt als To-do in die Stand-Datei. Bilder und jede andere Datei
+  (ZIP, PDF …) kommen mit ⌘V, durch Hineinziehen (auch aus der Vorschau oder aus Fotos) oder über „Anhängen …“ dazu –
+  Bilder sieht Claude direkt, von Dateien bekommt er den Pfad. Während Claude arbeitet, kannst du
   nachschreiben. Bis zu acht Aufträge laufen gleichzeitig (Standard zwei). Ein neues To-do für ein Projekt, in dem schon
   ein Auftrag läuft oder wartet, kommt zu diesem dazu – ein Projekt, ein Lauf, nichts doppelt.
 - **Menüleiste:** Das Symbol zeigt, wenn ein Auftrag auf dich wartet, und das Nutzungslimit; dazu gibt es echte
