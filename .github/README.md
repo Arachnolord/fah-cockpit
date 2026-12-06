@@ -108,8 +108,8 @@ einen Code, kommt er ins Feld:
   ein Auftrag läuft oder wartet, kommt zu diesem dazu – ein Projekt, ein Lauf, nichts doppelt.
 - **Menüleiste:** Das Symbol zeigt, wenn ein Auftrag auf dich wartet, und das Nutzungslimit; dazu gibt es echte
   Mitteilungen.
-- **Notizen und Wissensnetz:** Ideen und Notizen im Vault lesen und bearbeiten, Dateien per Hineinziehen als Notizen
-  importieren (Titel = Dateiname); das Wissensnetz zeigt Projekte, Notizen und Doku als Graph.
+- **Notizen und Wissensnetz:** Ideen und Notizen im Vault direkt bearbeiten (speichert von selbst), Dateien per
+  Hineinziehen als Notizen importieren (Titel = Dateiname); das Wissensnetz zeigt Projekte, Notizen und Doku als Graph.
 - **Sichern (optional):** Stand und Claudes Notizen je Projekt in einen Ordner (iCloud, NAS) oder auf einen eigenen
   Git-Server wie [FAH-Git](https://github.com/Arachnolord/fah-git).
 
