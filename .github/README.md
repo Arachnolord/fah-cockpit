@@ -93,12 +93,12 @@ einen Code, kommt er ins Feld:
   kannst sie im Cockpit selbst bearbeiten. Ein Kennzeichen vorn am To-do sortiert es: `(Betreiber)` für deine eigenen
   Schritte, `(Praxistest)` für Prüfungen am echten Gerät, `(optional)`.
 - **Favoriten:** Der Stern ☆ an einem Projekt heftet es oben in der Übersicht, in den To-dos und in der Seitenleiste an.
-- **Stimmen die To-dos?** „Prüfen“ an einem Projekt (oder „… Projekte prüfen lassen“ für alle ungeprüften) startet einen
+- **Stimmen die To-dos?** „Stand abgleichen“ an einem Projekt (oder oben in der Übersicht für alle veralteten zusammen) startet einen
   Auftrag: Claude gleicht jedes offene To-do mit seinem Gedächtnis, der Projekt-Doku, dem Code und Git ab, hakt Erledigtes
   mit Beleg ab, macht Halbfertiges zu deinem Schritt und streicht Überholtes – ohne Rückfrage. Danach zeigt das Projekt
-  „✓ geprüft“ – bis neue Commits kommen („2 Commits seitdem“); solche Projekte prüft das Cockpit von selbst nach, eins nach
-  dem anderen, wenn nichts anderes ansteht und dort gerade niemand arbeitet – die Pille sagt, wann („prüft gegen 14:40“,
-  „in Arbeit – prüft frühestens 15:06“). Abschaltbar in den Einstellungen.
+  „✓ To-dos abgeglichen“ – bis neue Commits kommen („seitdem 2 Commits“); solche Projekte prüft das Cockpit von selbst nach, eins nach
+  dem anderen, wenn nichts anderes ansteht und dort gerade niemand arbeitet – die Pille sagt, wann („automatisch gegen 14:40“,
+  „in Arbeit – automatisch frühestens 15:06“). Abschaltbar in den Einstellungen.
 - **Aufträge:** „Erledigen“ an einem To-do, „Mehrere wählen“ für mehrere To-dos in einem Auftrag oder eine eigene
   Anweisung auf der Projektseite. Ein wartender Auftrag lässt sich mit „Abbrechen“ aus der Schlange nehmen: Seine To-dos
   bleiben offen, eine eigene Anweisung kommt als To-do in die Stand-Datei. Bilder und jede andere Datei
