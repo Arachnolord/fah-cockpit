@@ -92,6 +92,8 @@ einen Code, kommt er ins Feld:
   mit den Abschnitten `## Stand`, `## Offen` (`- [ ] …`) und `## Erledigt`. Claude pflegt sie nach jedem Auftrag, du
   kannst sie im Cockpit selbst bearbeiten. Ein Kennzeichen vorn am To-do sortiert es: `(Betreiber)` für deine eigenen
   Schritte, `(Praxistest)` für Prüfungen am echten Gerät, `(optional)`.
+- **Angefangener Text bleibt:** Ein halb geschriebener Auftrag steht nach einem Wechsel im Cockpit wieder da – je Projekt, auch nach
+  einem Neustart der App.
 - **Favoriten:** Der Stern ☆ an einem Projekt heftet es oben in der Übersicht, in den To-dos und in der Seitenleiste an.
 - **Stimmen die To-dos?** „Stand abgleichen“ an einem Projekt (oder oben in der Übersicht für alle veralteten zusammen) startet einen
   Auftrag: Claude gleicht jedes offene To-do mit seinem Gedächtnis, der Projekt-Doku, dem Code und Git ab, hakt Erledigtes
